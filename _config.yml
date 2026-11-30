@@ -157,6 +157,8 @@ pwa:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 15
+# 예약 시각보다 조금 먼저 빌드돼도 글이 보이도록
+future: true
 
 # The base URL of your site
 baseurl: ""
